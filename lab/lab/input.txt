@@ -1,0 +1,6 @@
+DFS <airport_1> <time_1>
+BFS <airport_1> <time_1>
+CONNECT <airport_1> <airport_2> 
+SHORTEST <airport_1> <airport_2> <time_1> <time_2>
+COST <airport_1> <airport_2> <time_1>
+ALLPATHS <airport_1> <airport_2> <time_1> <time_2>
